@@ -1,0 +1,6 @@
+{
+  "key.category.healthhud.main": "Health HUD",
+  "key.healthhud.toggle": "Toggle health display (self / other players)",
+  "healthhud.mode.self": "Health HUD: showing YOUR health",
+  "healthhud.mode.others": "Health HUD: showing health of the player you look at"
+}
